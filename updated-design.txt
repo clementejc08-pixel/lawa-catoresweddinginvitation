@@ -1,0 +1,10 @@
+Latest update: created two separate invitation-style Wedding Entourage pages using the names and roles from the two supplied reference images. Removed RSVP form and response-request content. Preserved invitation design, music, countdown, venue, and dress code.
+
+
+Visual update: the opening screen retains the full-screen couple photo behind the envelope. Invitation content, photo gallery, and entourage pages use clean white backgrounds while preserving existing emerald-green and gold details, floral accents, gallery frames, mobile responsiveness, animations, music, map, and existing form/page functionality.
+
+Mobile cover fix: adjusted the opening-page background crop toward the couple so they remain visible on narrow phone screens. Desktop and all other pages/features are unchanged.
+
+Mobile entourage fix: stacked entourage name/group columns into a readable single-column layout on phones, constrained widths, and enabled safe wrapping for long names and headings. Desktop layout and all content/features remain unchanged.
+
+Latest refinements: five supplied photographs, each on its own gold-framed gallery page in the supplied display order; full-size viewer includes all five. The opening text and envelope share a centered layout on desktop and mobile. Best Man and Groomsmen now share the same centered desktop column, and Clianne Reign Pulsingay is corrected. The supplied ZIP did not contain an RSVP form, so no RSVP changes were made.
